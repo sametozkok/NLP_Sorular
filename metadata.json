@@ -1,0 +1,6 @@
+{
+  "name": "Doğal Dil İşleme Çalışma Soruları",
+  "description": "Doğal Dil İşleme (NLP) dersi için kapsamlı çalışma soruları ve sınav hazırlık uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
